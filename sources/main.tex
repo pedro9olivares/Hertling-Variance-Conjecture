@@ -1,0 +1,253 @@
+\documentclass[10pt,reqno]{amsart}
+\usepackage[letterpaper,margin=1.04in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage{hyperref}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\C}{\mathbb C}
+\newtheorem*{mainthm}{Theorem}
+\newtheorem*{familycor}{Corollary}
+\theoremstyle{remark}
+\newtheorem*{dimremark}{Remark}
+\hypersetup{hidelinks,pdftitle={A counterexample to Hertling's variance conjecture},
+ pdfauthor={Enrique Becerra, Ludmil Katzarkov, and Ernesto Lupercio}}
+
+\title[Hertling's variance conjecture]{A counterexample to Hertling's variance conjecture}
+\author{Enrique Becerra}
+\address[Enrique Becerra]{Departamento de Matem\'aticas, Cinvestav-IPN, Av. Instituto Polit\'ecnico Nacional 2508, San Pedro Zacatenco, 07360 Ciudad de M\'exico, Mexico}
+\email{ebecerra@math.cinvestav.mx}
+\author{Ludmil Katzarkov}
+\address[Ludmil Katzarkov]{Simons Center for Geometry and Physics, Stony Brook University, Stony Brook, NY 11794, USA\newline International Center for Mathematical Sciences--Sofia, Institute of Mathematics and Informatics, Bulgarian Academy of Sciences, Acad. G. Bonchev St., Block 8, 1113 Sofia, Bulgaria}
+\email{Ludmil.Katzarkov@stonybrook.edu}
+\author{Ernesto Lupercio}
+\address[Ernesto Lupercio]{Departamento de Matem\'aticas, Cinvestav-IPN, Av. Instituto Polit\'ecnico Nacional 2508, San Pedro Zacatenco, 07360 Ciudad de M\'exico, Mexico}
+\email{lupercio@math.cinvestav.mx}
+\subjclass[2020]{Primary 32S25, Secondary 32S35, 32S40}
+\date{}
+\keywords{isolated hypersurface singularity, spectrum, variance, vanishing cohomology, monodromy}
+\begin{document}
+\lefthyphenmin=2\relax\righthyphenmin=3\relax
+\hyphenation{num-bers}
+\emergencystretch=2em
+\begin{abstract}
+We construct a family of isolated threefold hypersurface singularities for which the variance of the spectrum exceeds one twelfth of its range, contrary to Hertling's conjecture. For the first member the excess is $1/1{,}009{,}008$, and its sign is determined by the line of constants on a transverse Milnor fibre with a free cyclic action of order thirteen.
+\end{abstract}
+\maketitle
+
+How much of the spectrum of a singularity can one recover from its two ends?
+Let $\alpha_1\leq\cdots\leq\alpha_\mu$ be the spectral numbers of an isolated
+hypersurface singularity in $r$ variables, in the normalization in which
+$\alpha_i+\alpha_{\mu+1-i}=r$. Hertling conjectured that
+\[
+ \Var(f):=\frac1\mu\sum_{i=1}^{\mu}\left(\alpha_i-\frac r2\right)^2
+ \ \leq\ \frac{\alpha_\mu-\alpha_1}{12}.
+\]
+He proved equality for weighted homogeneous singularities~\cite{H}, and
+Br\'elivet proved the inequality for plane curves~\cite{B}. In four variables
+the variance can be larger.
+
+Consider first the map $z\mapsto z^d$. The nearby fibre consists of $d$
+points. A turn about the origin permutes them cyclically. The constant
+functions extend across the origin, and the remaining $d-1$ characters give
+the spectral numbers $1/d,2/d,\ldots,(d-1)/d$. In higher dimensions the
+Hodge filtration on vanishing cohomology specifies the rational lifts of
+the monodromy phases~\cite{S}.
+
+\begin{mainthm}
+The polynomial
+\[
+ F=x^7+y^7+xz^6+wy^5z+w^3x^3y+w^8
+\]
+has an isolated critical point at the origin of $\C^4$. Its Milnor number
+is $1386$, its least and greatest spectral numbers are $4/7$ and $24/7$, and
+\[
+ \Var(F)=\frac5{21}+\frac1{1\,009\,008}.
+\]
+\end{mainthm}
+
+The septic cone $H=F-w^8$ has a singular line. We chose its transverse
+singularity so that the two ends of the Fermat spectrum survive the
+perturbation. Hertling's equality then cancels the weighted homogeneous
+terms in the variance, and one character of the transverse monodromy
+decides the sign.
+
+\begin{proof}
+The projective surface $H=0$ has just one singular point, $P=[0:0:0:1]$.
+Indeed, let $m_1,\dots,m_5$ be its monomials in the order displayed above.
+At a singular point the four logarithmic derivatives of $H$ vanish, so the
+vector of monomial values lies in the kernel of the exponent matrix (with
+one column per monomial). Its kernel is spanned by $b=(-1,4,1,-6,2)$, which
+also gives the relation $m_2^4m_3m_5^2=m_1m_4^6$.
+If $m=cb$ with $c\ne0$, this relation and $\sum_i b_i=0$ give
+$1=\prod_i b_i^{b_i}=-16/729$. Thus $m=0$, whence $x=y=0$ and
+$H_x=z^6$ gives $z=0$.
+
+In the chart $w=1$ the weighted principal part at $P$ is
+\[
+ g=x^3y+y^5z+xz^6,\qquad \deg(x,y,z)=(25,16,11),\qquad \deg g=91.
+\]
+The exponent determinant is $91$, so the logarithmic derivatives have no
+common zero on the torus. On the coordinate planes the partial derivatives
+vanish together only at the origin. Adding the higher-weight terms $x^7,y^7$
+preserves the Milnor number, hence the spectrum~\cite{V}. The weighted
+Jacobian algebra gives $\mu(g)=\prod_{h\in\{25,16,11\}}(91/h-1)=90$ and
+least spectral number $(25+16+11)/91=4/7$~\cite{H}.
+
+\pagebreak[3]
+Write $F_k=H+w^{7+k}$ for $k\geq1$, so $F_1=F$. The spectrum formula for
+this cone is stated for a general linear form $\ell$~\cite[Theorem~2.5]{Sa}.
+Normalize $\ell(P)=1$ in the chart $w=1$ and put $\ell_s=(1-s)w+s\ell$.
+Since $\ell_s(P)=1$, the Yomdin Milnor-number formula~\cite[p.~18]{ALM} gives an
+isolated singularity $H+\ell_s^{7+k}$ with $\mu_k=6^4+90k$ for every $s$.
+Its spectrum is constant~\cite{V}, so the formula applies to $w$ as well
+\cite[Remark~3.9, especially (3.9.4)]{DS}.
+
+For $F$ the formula starts with the spectrum of the Fermat septic
+$x^7+y^7+z^7+w^7$ and, for each spectral number $a$ of $g$ counted with
+multiplicity, replaces $L_7(a)$ by $L_8(a)$, where
+\begin{equation}
+ L_q(a)=\left\{a+\frac{j+\beta}{q}\;\middle|\; j=0,\ldots,q-1\right\},
+ \qquad \beta=1-\{7a\}.
+ \label{eq:packet}
+\end{equation}
+For $F_k$ the new progression is $L_{7+k}(a)$. Here $\{u\}$ denotes the
+fractional part, so $\beta=1$ when $7a$ is integral. Indeed, the terms of
+$L_7(a)$ are $(\lfloor7a\rfloor+j+1)/7$. Both progressions begin strictly
+above $a\geq4/7$. The least Fermat spectral number $4/7$ therefore survives,
+and symmetry gives $24/7$ at the other end. Write $W=20/7$ for their difference.
+
+Put $B_2(u)=u^2-u+1/6$ and $S_q(a)=\sum_{t\in L_q(a)}(t-2)^2$. Summing the
+arithmetic progressions in~\eqref{eq:packet} gives
+\[
+ S_{7+k}(a)-S_7(a)
+ =k\left(\left(a-\tfrac32\right)^2+\tfrac1{12}\right)
+ -\frac{k}{7(7+k)}B_2(\{7a\}).
+\]
+The Fermat spectrum has variance $W/12$. The spectrum of $g$ has centre
+$3/2$ and width $3-2(4/7)=W-1$. By Hertling's equality its variance is
+$(W-1)/12$, so the expression in parentheses sums to $90W/12$. It follows that
+\begin{equation}
+ \mu_k\left(\Var(F_k)-\frac W{12}\right)
+ =-\frac{k}{7(7+k)}\sum_a B_2(\{7a\}).
+ \label{eq:excess}
+\end{equation}
+
+The number thirteen comes from going once around the singular line of the
+septic cone. Write $(x,y,z)=w(u,v,s)$. On the nearby level $H=\varepsilon$
+the transverse equation is $H(u,v,s,1)=\varepsilon w^{-7}$. A turn of $w$
+makes the transverse parameter turn seven times in the opposite direction.
+On the weighted model $g$ these turns give $T^{-7}$, where $T$ is the
+weighted monodromy of order $91$. Thus
+$G=\langle T^{-7}\rangle=\langle T^7\rangle\cong\mu_{13}$.
+Inverting the generator preserves the sum in~\eqref{eq:excess}
+because $B_2(1-u)=B_2(u)$.
+
+Let $M$ be the Milnor fibre of $g$. An element $\zeta\in G$ acts by
+$(x,y,z)\mapsto(\zeta^{25}x,\zeta^{16}y,\zeta^{11}z)$. For a monomial $x^iy^jz^h$ in a homogeneous
+basis of the Jacobian algebra, the associated form $x^iy^jz^h\,dx\wedge
+dy\wedge dz$ has weight $d=25(i+1)+16(j+1)+11(h+1)$. Its spectral number
+is $a=d/91$, and pullback by $\zeta$ multiplies it by $\zeta^d$.
+Thus $\{7a\}=\{d/13\}$.
+
+Each weight is prime to thirteen, so $G$ acts freely on $M$. The fibre is
+homotopy equivalent to a bouquet of $90$ two-spheres~\cite[Theorems~6.5 and~7.2]{M}. Hence
+$\chi(M)=91$ and $\chi(M/G)=7$.
+
+Each cell downstairs lifts to a regular
+$G$-orbit upstairs. Since the cohomology is concentrated in even degrees,
+the equivariant Euler characteristic gives
+\[
+ H^0(M;\C)\oplus H^2(M;\C)\cong 7\,\C[G].
+\]
+Here we meet again the constant function. It spans $H^0(M;\C)$, and the
+map from the constant sheaf to nearby cycles sends $1$ to this function.
+Passing to vanishing cohomology removes its line. In $H^2(M;\C)$ this
+leaves six copies of the trivial character and seven of every other character.
+
+The thirteen characters of a regular representation together contribute
+$\sum_{j=0}^{12}B_2(j/13)=1/78$. The trivial character alone contributes
+$1/6$, more than all seven regular representations together. Removing it
+leaves $7/78-1/6=-1/13$. For $k=1$, \eqref{eq:excess} now says that
+the conjecture allows a total centred second moment of $330$, whereas
+the spectrum of $F$ has $330+1/728$. Dividing by $1386$ proves the theorem.
+\end{proof}
+
+\begin{familycor}
+For every integer $k\geq1$ the singularity $F_k=H+w^{7+k}$ has Milnor
+number $1296+90k$, spectral endpoints $4/7$ and $24/7$, and
+\[
+ \Var(F_k)-\frac5{21}=\frac{k}{91(7+k)(1296+90k)}>0.
+\]
+\end{familycor}
+\begin{proof}
+Substitute $-1/13$ for the character sum in~\eqref{eq:excess}.
+\end{proof}
+
+Eriksson and Freixas i Montplet express the local BCOV coefficient in terms
+of the spectral variance and a Bernoulli sum over the monodromy of the
+isolated singularity~\cite[Theorem~2]{EF}. In~\eqref{eq:excess} the sum runs
+over the seventh power of the transverse monodromy.
+
+\begin{dimremark}
+For a transverse curve with a free cyclic action the equivariant Euler
+characteristic is $[H^0]-[H^1]$. On solving for the vanishing cohomology
+$H^1$, the line of constants enters with a plus sign. For our transverse
+surface it enters $H^2$ with a minus sign. Adjoining a square to $F$
+translates its spectrum by $1/2$~\cite{S}, so the same excess occurs in
+every hypersurface dimension at least three. Does Hertling's inequality
+hold for isolated surface singularities in three variables?
+\end{dimremark}
+
+\section*{Acknowledgements}
+
+{\raggedright Enrique Becerra thanks the Institute for the Mathematical Sciences of the
+	Americas (IMSA) at the University of Miami for its hospitality, parts of this work were done while visiting IMSA. Ludmil Katzarkov acknowledges support from the Simons Foundation
+(grant~\mbox{SFI-MPS-T-Institutes-00007697} and Simons Investigators
+Award~\mbox{003136}), from the Ministry of Education and Science of
+the Republic of Bulgaria (grant~\mbox{DO1-239/10.12.2024}), and from
+the National Science Foundation (FRG grants~\mbox{DMS-2245099}
+and~\mbox{DMS-2255039}). Ernesto Lupercio's work was supported by the Simons Foundation under grant \mbox{SFI-MPS-T-Institutes-00007697} and by the Ministry of Education and Science of
+the Republic of Bulgaria under grant \mbox{DO1-239/10.12.2024}. He thanks Cinvestav
+for sabbatical leave, during which most of this work was performed, and the
+Institute for the Mathematical Sciences of the Americas (IMSA) at the
+University of Miami for hospitality and support during the preparation of this
+work. He thanks Mikhail Shkolnikov for helpful conversations.\par}
+
+\section*{AI Declaration}
+The mathematical ideas in this paper belong to the authors. Guided by the authors, OpenAI Codex (GPT-6) searched for the example, checked the proof, wrote the verification code, and assisted in revising the manuscript. Anthropic Claude (Fable 5.2) provided a separate computational and editorial review.
+
+
+\begin{thebibliography}{ALM06}
+\bibitem[ALM06]{ALM} E. Artal Bartolo, I. Luengo and A. Melle Hern\'andez,
+\href{https://doi.org/10.1017/CBO9780511526374.005}{Superisolated surface singularities},
+in \emph{Singularities and Computer Algebra}, London Math. Soc. Lecture
+Note Ser., vol.~324, Cambridge Univ. Press, 2006, 13--39.
+\bibitem[Br04]{B} T. Br\'elivet,
+\href{https://arxiv.org/abs/math/0405489}{The Hertling conjecture in dimension 2},
+arXiv:math/0405489 (2004).
+\bibitem[DS14]{DS} A. Dimca and M. Saito,
+\href{https://doi.org/10.1112/S0010437X13007513}{Number of Jordan blocks of
+the maximal size for local monodromies}, \emph{Compos. Math.} \textbf{150}
+(2014), 344--368.
+\bibitem[EF26]{EF} D. Eriksson and G. Freixas i Montplet,
+\href{https://arxiv.org/abs/2609.12849}{Spectrum of singularities, analytic
+torsion and Calabi--Yau degenerations}, arXiv:2609.12849 (2026).
+\bibitem[Her01]{H} C. Hertling,
+\href{https://doi.org/10.1007/978-94-010-0834-1_10}{Frobenius manifolds and
+variance of the spectral numbers}, in \emph{New Developments in Singularity Theory},
+Kluwer, 2001, 235--255. See \href{https://arxiv.org/abs/math/0007187}{Variance of the spectral numbers}, arXiv:math/0007187, Theorem~1.1 and Conjecture~1.2.
+\bibitem[Mil68]{M} J. Milnor,
+\href{https://www.jstor.org/stable/j.ctt1bd6kvv}{\emph{Singular Points of Complex Hypersurfaces}},
+Annals of Mathematics Studies, vol.~61, Princeton Univ. Press, 1968.
+\bibitem[Sai91]{Sa} M. Saito,
+\href{https://doi.org/10.1007/BF01446597}{On Steenbrink's conjecture},
+\emph{Math. Ann.} \textbf{289} (1991), 703--716.
+\bibitem[Ste89]{S} J. H. M. Steenbrink,
+\href{https://www.numdam.org/item/AST_1989__179-180__163_0/}{The spectrum of
+hypersurface singularities}, \emph{Ast\'erisque} \textbf{179--180} (1989), 163--184.
+\bibitem[Var82]{V} A. N. Varchenko,
+\href{https://www.mathnet.ru/eng/faa1590}{The complex exponent of a singularity
+does not change along strata $\mu=\mathrm{const}$}, \emph{Funct. Anal. Appl.}
+\textbf{16} (1982), 1--9.
+\end{thebibliography}
+\end{document}

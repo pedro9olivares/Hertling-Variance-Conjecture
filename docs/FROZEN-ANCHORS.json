@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "seal_limits": {
+    "max_body_lines": 3,
+    "max_body_bytes": 240
+  },
+  "anchors": [
+    {
+      "id": "hertling-counterexample-relative-v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Project author in chat",
+        "approved_at": "2026-12-10",
+        "approval_ref": "docs/AUTHOR-RULINGS.md#exact-conditional-declaration",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "sha256:fdbbbe1de4009d76bbb030bf4b7dcbe23f41e8b1bca8747214882a255b5a3f10",
+        "range": "sources/main.tex:56-66 and 175-184"
+      },
+      "contract": {
+        "id": "hertling.counterexample.relative",
+        "version": "1"
+      },
+      "path": "HertlingVariance/Frozen/CounterexampleOfPublishedResults.lean",
+      "export": "HertlingVariance.counterexample_of_published_results",
+      "implementation": {
+        "module": "HertlingVariance.Internal.Relative",
+        "export": "HertlingVariance.prove_counterexample_of_published_results"
+      },
+      "split_policy": {
+        "source_group": "hertling.counterexample.relative",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/AUTHOR-RULINGS.md#exact-conditional-declaration"
+      },
+      "abi_sha256": "b9f082fb0b64d385e8e458ced6ab38d21d2d2c77bf982d8d4f33b4c12f35100c",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "d9dae0ccf4a4c21d8bfd7a8827940ca864195088d5058da26b17c46ed9822cb6",
+      "suffix_sha256": "ffc064a4de251d82daaff0d45b0ecc4d5169f82b2222d5de7f657d490f08a8a5",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Published inputs for the conditional theorem
+
+The theorem takes a normalized spectrum on isolated complex polynomial germs as a parameter. Each row identifies one of its explicit mathematical hypotheses.
+
+| Lean hypothesis | Published statement and its role |
+| --- | --- |
+| `spectrumCardinality` | The degree of the spectrum equals the Milnor number. This connects the multiset cardinality to the local Jacobian-algebra dimension. [Steenbrink, *Semicontinuity of the singularity spectrum*, §2.1](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf#page=6) |
+| `weightedJacobianSpectrum` | The weighted homogeneous spectrum is given by the shifted Hilbert series of the graded Jacobian algebra. The Lean statement uses the specialization where the numerator factors pair with denominator factors as geometric series. [Hertling, equations (1.1)–(1.2) and (7.12)](https://arxiv.org/pdf/math/0007187) |
+| `semiquasihomogeneousMilnor` | Higher-weight terms preserve isolation and the Milnor number of a weighted homogeneous isolated principal part. Apply this along the pencil with principal part \(g\). [Boubakri–Greuel–Markwig, Proposition 3.7](https://arxiv.org/pdf/1005.4503#page=15) |
+| `muConstantSpectrum` | Spectrum constancy in a Milnor-number-constant deformation, restricted here to a complex polynomial pencil. [Varchenko, Theorem 2](https://www.mathnet.ru/eng/faa1590) and [Steenbrink, Theorem 2.8](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf#page=8) |
+| `yomdinMilnor` | The Yomdin isolation criterion and Milnor-number formula, restricted to degree seven, four variables, a unique projective singular point in the fourth chart, and higher term \(w^{7+k}\). [Artal Bartolo–Luengo–Melle Hernández, §1, p. 18](https://arxiv.org/pdf/math/0509283#page=6) |
+| `yomdinSpectrum` | The Yomdin spectral correction for an admissible coordinate perturbation. The Lean equality adds the removed packets to both sides to retain multiplicities. The direct published Yomdin version includes the transfer from a sufficiently general linear form. [Artal Bartolo–Luengo–Melle Hernández, Theorem 1.4](https://arxiv.org/pdf/math/0509283#page=7) and [Dimca–Saito, Remark 3.9, equations (3.9.1)–(3.9.4) and following paragraph](https://arxiv.org/pdf/1206.3895#page=16) |
+| `hertlingEquality` | For the weighted homogeneous Fermat and transverse germs, the variance equals one twelfth of the spectral range. [Hertling, Theorem 1.1](https://arxiv.org/pdf/math/0007187#page=1) |
+| `spectralSymmetry` | An isolated spectrum in \(n\) variables is invariant under reflection about \(n/2\) in the manuscript's normalization. [Hertling, p. 1, with the manuscript's shift by one](https://arxiv.org/pdf/math/0007187#page=1) |
+
+Instantiating the spectral parameter still requires a construction of the normalized Steenbrink spectrum from vanishing cohomology. In Lean, the Milnor number uses the Jacobian algebra of the polynomial ring localized at the origin. To identify it with the analytic Milnor number used in the references, one must show that the isolated Jacobian quotients have finite length and compare them in their common formal completion. Completion leaves a finite-length quotient unchanged.

@@ -1,0 +1,7 @@
+{
+  "library_dirs": ["HertlingVariance"],
+  "manifest": "docs/FROZEN-ANCHORS.json",
+  "allow": {},
+  "extra_tokens": {},
+  "extra_attributes": []
+}
