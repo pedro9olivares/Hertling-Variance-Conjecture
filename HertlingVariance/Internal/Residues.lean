@@ -2,7 +2,6 @@ module
 
 public import HertlingVariance.SpectrumArithmetic
 public import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.NormNum
 
 /-!
 # The spectrum of the transverse weighted model

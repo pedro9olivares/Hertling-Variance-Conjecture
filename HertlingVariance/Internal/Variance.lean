@@ -3,8 +3,6 @@ module
 public import HertlingVariance.SpectrumArithmetic
 import HertlingVariance.Internal.Packets
 import Mathlib.Algebra.BigOperators.Ring.Multiset
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.NormNum
 
 /-!
 # Variance of a spectrum obtained by packet replacement

@@ -7,8 +7,6 @@ import HertlingVariance.Internal.Packets
 import HertlingVariance.Internal.TransverseModel
 import HertlingVariance.Internal.Variance
 import HertlingVariance.Internal.WeightedEndpoints
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
 
 /-!
 # Assembly of the relative counterexample

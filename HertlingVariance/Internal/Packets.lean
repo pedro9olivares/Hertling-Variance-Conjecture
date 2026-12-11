@@ -2,8 +2,6 @@ module
 
 public import HertlingVariance.SpectrumArithmetic
 import HertlingVariance.Internal.RationalSums
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.NormNum
 
 /-!
 # The second moment and lower endpoint of spectral packets

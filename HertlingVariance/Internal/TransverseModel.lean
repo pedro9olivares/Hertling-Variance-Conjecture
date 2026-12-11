@@ -2,9 +2,6 @@ module
 
 public import HertlingVariance.Basic
 public import HertlingVariance.Internal.Residues
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
 
 /-!
 # The transverse weighted model

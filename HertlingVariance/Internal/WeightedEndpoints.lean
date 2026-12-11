@@ -1,7 +1,6 @@
 module
 
 public import HertlingVariance.Internal.Residues
-import Mathlib.Tactic.NormNum
 
 /-!
 # Endpoints of the Fermat and transverse weighted exponent multisets

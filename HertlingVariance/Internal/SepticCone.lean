@@ -1,10 +1,6 @@
 module
 
 public import HertlingVariance.Basic
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FinCases
 
 public section
 
@@ -31,28 +27,10 @@ private theorem gradients (z : Fin 4 → ℂ) :
       (7 * z 1 ^ 6 + 5 * z 3 * z 1 ^ 4 * z 2 + z 3 ^ 3 * z 0 ^ 3 = 0) ∧
       (6 * z 0 * z 2 ^ 5 + z 3 * z 1 ^ 5 = 0) ∧
       (z 1 ^ 5 * z 2 + 3 * z 3 ^ 2 * z 0 ^ 3 * z 1 = 0) := by
-  simp only [CriticalPoint, septicCone, pderiv_mul, pderiv_pow,
-    pderiv_X, map_add, map_mul, map_pow, eval_X, map_natCast]
-  constructor
-  · intro h
-    have h0 := h 0
-    have h1 := h 1
-    have h2 := h 2
-    have h3 := h 3
-    norm_num at h0 h1 h2 h3
-    constructor
-    · linear_combination h0
-    constructor
-    · linear_combination h1
-    constructor
-    · linear_combination h2
-    · linear_combination h3
-  · rintro ⟨h0, h1, h2, h3⟩ i
-    fin_cases i <;> norm_num [Pi.single_apply]
-    · linear_combination h0
-    · linear_combination h1
-    · linear_combination h2
-    · linear_combination h3
+  simp only [CriticalPoint, Fin.forall_fin_succ, Fin.forall_fin_zero, and_true,
+    septicCone, pderiv_mul, pderiv_pow, pderiv_X, map_add, map_mul, map_pow, eval_X,
+    map_natCast]
+  norm_num [Pi.single_apply, mul_assoc, mul_left_comm, mul_comm, add_assoc, add_left_comm, add_comm]
 
 /-- The critical locus of the septic cone is precisely its fourth coordinate axis. -/
 theorem septicCone_criticalPoint_iff (z : Fin 4 → ℂ) :
